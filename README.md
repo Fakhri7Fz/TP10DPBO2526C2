@@ -287,42 +287,42 @@ TP10DPBO2526C2/
 │   ├── 04-Peserta-Event.png
 │   ├── 05-Pendaftaran-Event.png
 │   └── erd.png
-├── project/
-│   ├── index.php
-│   ├── config/
-│   │   └── database.php
-│   ├── database/
-│   │   └── database.sql
-│   ├── Models/
-│   │   ├── EventModel.php
-│   │   ├── ParticipantModel.php
-│   │   ├── RegistrationModel.php
-│   │   ├── UnitModel.php
-│   │   └── VenueModel.php
-│   ├── ViewModels/
-│   │   ├── BaseViewModel.php
-│   │   ├── ErrorViewModel.php
-│   │   ├── EventViewModel.php
-│   │   ├── ParticipantViewModel.php
-│   │   ├── RegistrationViewModel.php
-│   │   ├── UnitViewModel.php
-│   │   └── VenueViewModel.php
-│   ├── Views/
-│   │   ├── error.html
-│   │   ├── event_form.html
-│   │   ├── event_list.html
-│   │   ├── layout.html
-│   │   ├── participant_form.html
-│   │   ├── participant_list.html
-│   │   ├── registration_form.html
-│   │   ├── registration_list.html
-│   │   ├── unit_form.html
-│   │   ├── unit_list.html
-│   │   ├── venue_form.html
-│   │   └── venue_list.html
-│   └── assets/
-│       ├── Indonesia University of Education Logo (UPI).jfif
-│       └── style.css
+└── project/
+    ├── index.php
+    ├── config/
+    │   └── database.php
+    ├── database/
+    │   └── database.sql
+    ├── Models/
+    │   ├── EventModel.php
+    │   ├── ParticipantModel.php
+    │   ├── RegistrationModel.php
+    │   ├── UnitModel.php
+    │   └── VenueModel.php
+    ├── ViewModels/
+    │   ├── BaseViewModel.php
+    │   ├── ErrorViewModel.php
+    │   ├── EventViewModel.php
+    │   ├── ParticipantViewModel.php
+    │   ├── RegistrationViewModel.php
+    │   ├── UnitViewModel.php
+    │   └── VenueViewModel.php
+    ├── Views/
+    │   ├── error.html
+    │   ├── event_form.html
+    │   ├── event_list.html
+    │   ├── layout.html
+    │   ├── participant_form.html
+    │   ├── participant_list.html
+    │   ├── registration_form.html
+    │   ├── registration_list.html
+    │   ├── unit_form.html
+    │   ├── unit_list.html
+    │   ├── venue_form.html
+    │   └── venue_list.html
+    └── assets/
+        ├── Indonesia University of Education Logo (UPI).jfif
+        └── style.css
 ```
 
 ## Kesimpulan
