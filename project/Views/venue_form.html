@@ -1,0 +1,16 @@
+<div class="form-heading"><h2>{{form_title}}</h2><p>Lokasi yang telah digunakan event perlu dilepas dari event sebelum dihapus.</p></div>
+{{form_error}}
+<form class="data-form" action="{{form_action}}" method="post">
+    {{csrf_field}}
+    <label>Nama lokasi
+        <input type="text" name="venue_name" value="{{venue_name}}" maxlength="120" required>
+    </label>
+    <label>Alamat atau area kampus
+        <input type="text" name="location" value="{{location}}" maxlength="180" required>
+    </label>
+    <label>Kapasitas (orang)
+        <input type="number" name="capacity" value="{{capacity}}" min="1" step="1" required>
+    </label>
+    <div class="form-actions"><button class="button button-primary" type="submit">Simpan lokasi</button>
+        <a class="button button-quiet" href="index.php?entity=venues">Kembali</a></div>
+</form>

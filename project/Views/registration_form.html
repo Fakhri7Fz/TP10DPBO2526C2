@@ -1,0 +1,16 @@
+<div class="form-heading"><h2>{{form_title}}</h2><p>Pilih peserta dan event. Satu peserta hanya dapat terdaftar sekali pada event yang sama.</p></div>
+{{form_error}}
+<form class="data-form" action="{{form_action}}" method="post">
+    {{csrf_field}}
+    <label>Event
+        <select name="event_id" required><option value="">Pilih event</option>{{event_options}}</select>
+    </label>
+    <label>Peserta
+        <select name="participant_id" required><option value="">Pilih peserta</option>{{participant_options}}</select>
+    </label>
+    <label>Status kehadiran
+        <select name="registration_status" required>{{status_options}}</select>
+    </label>
+    <div class="form-actions"><button class="button button-primary" type="submit">Simpan pendaftaran</button>
+        <a class="button button-quiet" href="index.php?entity=registrations">Kembali</a></div>
+</form>

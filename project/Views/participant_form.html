@@ -1,0 +1,16 @@
+<div class="form-heading"><h2>{{form_title}}</h2><p>Alamat email digunakan sebagai identitas unik peserta.</p></div>
+{{form_error}}
+<form class="data-form" action="{{form_action}}" method="post">
+    {{csrf_field}}
+    <label>Nama lengkap
+        <input type="text" name="full_name" value="{{full_name}}" maxlength="120" required>
+    </label>
+    <label>Email
+        <input type="email" name="email" value="{{email}}" maxlength="180" required>
+    </label>
+    <label>Nomor telepon
+        <input type="tel" name="phone" value="{{phone}}" maxlength="30" required>
+    </label>
+    <div class="form-actions"><button class="button button-primary" type="submit">Simpan peserta</button>
+        <a class="button button-quiet" href="index.php?entity=participants">Kembali</a></div>
+</form>

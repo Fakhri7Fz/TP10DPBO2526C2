@@ -1,0 +1,22 @@
+<div class="form-heading"><h2>{{form_title}}</h2><p>Pilih unit penyelenggara dan lokasi yang sudah terdaftar.</p></div>
+{{form_error}}
+<form class="data-form" action="{{form_action}}" method="post">
+    {{csrf_field}}
+    <label>Nama event
+        <input type="text" name="title" value="{{title}}" maxlength="160" required>
+    </label>
+    <label>Tanggal dan waktu
+        <input type="datetime-local" name="event_datetime" value="{{event_datetime}}" required>
+    </label>
+    <label>Unit penyelenggara
+        <select name="unit_id" required><option value="">Pilih unit</option>{{unit_options}}</select>
+    </label>
+    <label>Lokasi
+        <select name="venue_id" required><option value="">Pilih lokasi</option>{{venue_options}}</select>
+    </label>
+    <label>Deskripsi <span class="optional">(opsional)</span>
+        <textarea name="description" rows="4" maxlength="2000">{{description}}</textarea>
+    </label>
+    <div class="form-actions"><button class="button button-primary" type="submit">Simpan event</button>
+        <a class="button button-quiet" href="index.php?entity=events">Kembali</a></div>
+</form>

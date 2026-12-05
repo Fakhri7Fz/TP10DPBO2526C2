@@ -1,0 +1,13 @@
+<div class="form-heading"><h2>{{form_title}}</h2><p>Informasi unit ditautkan pada event yang diselenggarakannya.</p></div>
+{{form_error}}
+<form class="data-form" action="{{form_action}}" method="post">
+    {{csrf_field}}
+    <label>Nama unit
+        <input type="text" name="unit_name" value="{{unit_name}}" maxlength="120" required>
+    </label>
+    <label>Fakultas atau organisasi
+        <input type="text" name="faculty_name" value="{{faculty_name}}" maxlength="120" required>
+    </label>
+    <div class="form-actions"><button class="button button-primary" type="submit">Simpan unit</button>
+        <a class="button button-quiet" href="index.php?entity=units">Kembali</a></div>
+</form>
